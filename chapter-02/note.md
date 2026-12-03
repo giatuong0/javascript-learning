@@ -1,0 +1,6 @@
+3/12/2026
+Chapter 2
+- variables: let, const... =....
+- type: strings, booleans, int, float....
+- expressions: +-*/ (math related)
+- in a flowchart a diamond shaped box is for decision point
