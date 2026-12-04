@@ -15,3 +15,13 @@ LOOP: while the ship is not sunk
     END ELSE
 END LOOP 
 TELL user stats
+
+ON 1X7 GRID
+let location1 = 3;
+let location2 = 4;
+let location3 = 5; (ship's locations)
+
+let guess; ( hold current guess, overwritten every turn)
+let hits = 0;
+let guesses = 0; (hold the number of guesses)?
+let isSunk = false; (sunk or not)
