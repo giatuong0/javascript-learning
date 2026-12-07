@@ -23,9 +23,11 @@ while (isSunk == false) {                          // While the battleship is no
         alert("You sank my battleship!");     //TELL user
       }  
     } else {
-      alert("MISS!");                   //TELL user MISS
+      alert("MISS!");                   // else TELL user MISS
     } 
   }
 }
-
+let stats = "You took " + guesses + " guesses to sink the battleship, " +
+            "which means your shooting accuracy was " + (3 / guesses);
+alert(stats);                           //TELL user stats
 
