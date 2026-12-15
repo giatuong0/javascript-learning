@@ -60,4 +60,4 @@ console.log(clunkCounter);
 
 ## Result for thingamajig(5)
 - "clunk" printed 120 times,
-- Two counters: num counts DOWN (stops the loop), clunkCounter counts UP (counts prints)
+- Two counters: num counts DOWN (stops the loop), clunkCounter counts UP (counts prints) */
